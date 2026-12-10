@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+report.md
+findings.json
+# never commit real captures from networks you do not own
+captures/
